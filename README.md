@@ -95,13 +95,13 @@ currency-converter/
 1. Clone the repository
 
    ```bash
-   git clone https://github.com/<your-username>/<repository-name>.git
+   git clone https://github.com/abhilash-mattapally/currency-converter.git
    ```
 
 2. Move into the project folder
 
    ```bash
-   cd <repository-name>
+   cd abhilash-mattapally
    ```
 
 3. Open `index.html` in your browser, or start a local server
