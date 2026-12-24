@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <main class="container">
+        <div class="header">
+            <h1>Currency Converter</h1>
+        </div>
+        <form>
+            <div class="amount">
+                <label for="amount">Amount</label>
+                <div class="input-container">
+                    <span class="currency-symbol">$</span>
+                    <input id="amount" type="number" value="100" min="0.01" step="any" placeholder="Enter amount" required>
+                </div>
+            </div>
+            <div class="dropdown">
+                <div class="currency-box from">
+                    <label for="from">From</label>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="US flag">
+                        <select name="from" id="from"></select>
+                    </div>
+                </div>
+                <button type="button" class="swap-btn">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                </button>
+                <div class="currency-box to">
+                    <label for="to">To</label>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/IN/flat/64.png" alt="India flag">
+                        <select name="to" id="to"></select>
+                    </div>
+                </div>
+            </div>
+            <div class="result">
+                <span class="result-label">Exchange Result</span>
+                <div class="msg">Enter amount and select currencies.</div>
+            </div>
+            <button type="submit" class="convert-btn">
+                <span>Get Exchange Rate</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </form>
+    </main>
+    <script src="codes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
